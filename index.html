@@ -1,26 +1,78 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>my-app</title>
+    <title>Услуги и сервисы | CPS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/js/main.js"></script>
-
-    <div class="swiper">
-  <div class="swiper-wrapper">
-    <div class="swiper-slide">Слайд 1</div>
-    <div class="swiper-slide">Слайд 2</div>
-    <div class="swiper-slide">Слайд 3</div>
-  </div>
-  <!-- Стрелки и пагинация -->
-  <div class="swiper-button-prev"></div>
-  <div class="swiper-button-next"></div>
-  <div class="swiper-pagination"></div>
+ <header class="header">
+      <div class="container header__container">
+        <a href="/" class="header__logo">
+          <span class="header__burger">☰</span>
+          <img src="/src/assets/logo.png" alt="Логотип CPS" class="header__logo-img">
+        </a>
+    
+    <div class="header__actions">
+  <a href="#" class="icon-btn">
+    <img src="/icons/call.png" alt="Позвонить" class="icon-btn__img">
+  </a>
+  <a href="#" class="icon-btn">
+    <img src="/icons/chat.png" alt="Написать в чат" class="icon-btn__img">
+  </a>
+  <a href="#" class="icon-btn">
+    <img src="/icons/profile.png" alt="Написать письмо" class="icon-btn__img">
+  </a>
 </div>
+  </div>
+</header>
 
+<main class="main">
+  <div class="container">
+    <!-- Верхняя панель: Заголовок слева, кнопки справа -->
+    <div class="page-header">
+      <h1 class="page-title">Услуги и сервисы</h1>
+<div class="page-actions">
+  <a href="#" class="action-link">
+    Оставить заявку 
+    <img src="/icons/checkstatus.png" alt="Заявка" class="action-icon-img">
+  </a>
+  <a href="#" class="action-link">
+    Статус ремонта 
+    <img src="/icons/repair.png" alt="Статус" class="action-icon-img">
+  </a>
+</div>
+    </div>
+
+    <!-- Табы -->
+    <nav class="tabs">
+      <ul class="tabs__list">
+        <li><a href="#" class="tabs__link tabs__link--active">Ремонтируемые бренды</a></li>
+        <li><a href="#" class="tabs__link">Ремонтируемые устройства</a></li>
+        <li><a href="#" class="tabs__link">Цены на услуги</a></li>
+        <li><a href="#" class="tabs__link">Адреса сервисных центров</a></li>
+        <li><a href="#" class="tabs__link">Специальные цены</a></li>
+      </ul>
+    </nav>
+
+    <!-- Статья (Белая карточка) -->
+    <article class="article">
+      <div class="article__content">
+        <p class="article__text">Мы являемся авторизованным сервисным центром по ремонту техники Dell. Только у нас вы можете отремонтировать свой ноутбук Dell с официальной гарантией производителя.</p>
+        <p class="article__text">Мы успешно работаем с 1992 года и заслужили репутацию надежного партнера, что подтверждает большое количество постоянных клиентов. Мы гордимся тем, что к нам обращаются по рекомендациям и, в свою очередь, советуют нас родным и близким.</p>
+        <a href="#" class="article__more">Читать далее <span>⇩</span></a>
+      </div>
+      <div class="article__image">
+        <img src="/src/assets/hero.png" alt="Вывеска CPS">
+      </div>
+    </article>
+  </div>
+</main>
+
+    <!-- Подключение скрипта -->
+    <script type="module" src="/src/js/main.js"></script>
   </body>
 </html>

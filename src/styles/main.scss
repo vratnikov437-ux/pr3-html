@@ -1,10 +1,10 @@
-// 1. Сначала подключаем переменные и миксины с "as *", 
-// чтобы их можно было использовать без префиксов (например, просто $color-primary)
+// @use 'fonts';
 @use 'variables' as *;
 @use 'mixins' as *;
-
-// 2. Подключаем базовые стили
 @use 'base';
 
-// 3. Подключаем компоненты (если создали папку components)
-// @use 'components/button';
+@use 'components/header';
+@use 'components/icon-button';
+@use 'components/page-title';
+@use 'components/tabs';
+@use 'components/article';

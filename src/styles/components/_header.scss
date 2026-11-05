@@ -16,15 +16,6 @@
     align-items: center;
     gap: 10px;
     text-decoration: none;
-    color: #555;
-    font-size: 24px;
-    font-weight: bold;
-  }
-
-  &__logo-img {
-    height: 30px;
-    width: auto;
-    display: block;
   }
 
   &__burger {
@@ -39,13 +30,32 @@
     font-size: 14px;
   }
 
+  &__divider {
+    width: 1px;
+    height: 24px;
+    background-color: #ddd;
+    margin: 0 5px;
+  }
+
+  &__logo-img {
+    height: 30px;
+  }
+
   &__actions {
     display: flex;
-    gap: 10px;
+    align-items: center;
+    gap: 15px;
+  }
+
+  &__actions-divider {
+    display: none; 
+    width: 1px;
+    height: 24px;
+    background-color: #ddd;
+    margin: 0 5px;
   }
 }
 
-/* Кнопка с иконкой в шапке (без фона) */
 .icon-btn {
   display: flex;
   align-items: center;
@@ -54,14 +64,54 @@
   transition: opacity 0.2s ease;
 
   &:hover {
-    opacity: 0.7; /* Легкое затемнение при наведении */
+    opacity: 0.7;
   }
 
-  /* Стили для самой картинки */
   &__img {
-    width: 26px;  /* Увеличили размер (было 18px) */
-    height: 26px;
+    width: 32px;
+    height: 32px;
     object-fit: contain;
     display: block;
+  }
+
+  &--header {
+    display: none; 
+  }
+}
+
+@media (min-width: 768px) {
+  .header {
+    padding: 20px 0;
+  }
+
+  .header__logo-img {
+    height: 35px;
+  }
+
+  .header__divider {
+    display: none; 
+  }
+
+  .header__actions {
+    gap: 20px;
+  }
+
+  .header__actions-divider {
+    display: block; 
+  }
+
+  .icon-btn--header {
+    display: flex; 
+  }
+  
+  .icon-btn__img {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .header {
+    display: none; 
   }
 }

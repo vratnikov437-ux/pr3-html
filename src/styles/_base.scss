@@ -13,11 +13,12 @@
 }
 
 body {
-  background-color: #f2f2f2;
+  background-color: #f4f5f7; 
   font-family: 'PT Sans', sans-serif;
   margin: 0;
   color: #333;
   line-height: 1.5;
+  font-size: 15px; /* Мобильный размер */
 }
 
 img {
@@ -38,7 +39,18 @@ ul {
 }
 
 .container {
-  max-width: 1200px;
+  max-width: 1300px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 0 16px; /* Мобилка */
+}
+
+/* --- Планшет (от 768px) --- */
+@media (min-width: 768px) {
+  body { font-size: 16px; }
+  .container { padding: 0 30px; }
+}
+
+/* --- Большой ПК (от 1200px) --- */
+@media (min-width: 1200px) {
+  .container { padding: 0 40px; }
 }

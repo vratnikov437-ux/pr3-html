@@ -233,7 +233,7 @@ a:focus-visible {
 
 /* Размещение основного содержимого рядом с фиксированной панелью */
 @media (min-width: 1200px) {
-  .main {
+  body.sidebar-is-open .main {
     margin-left: 320px;
   }
 }
@@ -249,7 +249,7 @@ a:focus-visible {
 
 .sidebar-reopen {
   position: fixed;
-  z-index: 9;
+  z-index: 11;
   top: 20px;
   left: 20px;
   display: none;
@@ -270,8 +270,16 @@ a:focus-visible {
   filter: brightness(1.1);
 }
 
-body.sidebar-is-closed .sidebar-reopen {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+@media (min-width: 1200px) {
+  body.sidebar-is-closed .sidebar-reopen {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 1199px) {
+  .sidebar-reopen {
+    display: none !important;
+  }
 }

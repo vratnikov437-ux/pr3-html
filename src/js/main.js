@@ -26,3 +26,16 @@ const swiper = new Swiper('.swiper', {
 });
 
 console.log('Проект успешно запущен! Скрипты загружены.');
+
+// Управление боковой панелью CPS
+const sidebar = document.querySelector('#cps-sidebar');
+const menuOpenButton = document.querySelector('.header__burger');
+const menuCloseButton = document.querySelector('.sidebar__close');
+
+menuOpenButton?.addEventListener('click', () => {
+  sidebar?.classList.remove('sidebar--closed');
+});
+
+menuCloseButton?.addEventListener('click', () => {
+  sidebar?.classList.add('sidebar--closed');
+});

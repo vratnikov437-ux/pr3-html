@@ -36,6 +36,14 @@ menuOpenButton?.addEventListener('click', () => {
   sidebar?.classList.remove('sidebar--closed');
 });
 
+const menuReopenButton = document.querySelector('.sidebar-reopen');
+
 menuCloseButton?.addEventListener('click', () => {
   sidebar?.classList.add('sidebar--closed');
+  document.body.classList.add('sidebar-is-closed');
+});
+
+menuReopenButton?.addEventListener('click', () => {
+  sidebar?.classList.remove('sidebar--closed');
+  document.body.classList.remove('sidebar-is-closed');
 });

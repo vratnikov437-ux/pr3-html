@@ -36,11 +36,13 @@ const menuReopenButton = document.querySelector('.sidebar-reopen');
 const openSidebar = () => {
   sidebar?.classList.remove('sidebar--closed');
   document.body.classList.remove('sidebar-is-closed');
+  document.body.classList.add('sidebar-is-open');
 };
 
 const closeSidebar = () => {
   sidebar?.classList.add('sidebar--closed');
   document.body.classList.add('sidebar-is-closed');
+  document.body.classList.remove('sidebar-is-open');
 };
 
 menuOpenButton?.addEventListener('click', openSidebar);

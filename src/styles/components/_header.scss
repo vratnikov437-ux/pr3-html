@@ -22,12 +22,12 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 32px;
-    height: 32px;
+    width: 40px;
+    height: 40px;
     background-color: #e5175f;
     color: white;
     border-radius: 50%;
-    font-size: 14px;
+    font-size: 20px;
     border: 0;
     padding: 0;
     cursor: pointer;
@@ -99,6 +99,10 @@
 
   .header__divider {
     display: none; 
+  }
+
+  .header__burger {
+    flex: 0 0 40px;
   }
 
   .header__actions {

@@ -31,19 +31,18 @@ console.log('Проект успешно запущен! Скрипты загр
 const sidebar = document.querySelector('#cps-sidebar');
 const menuOpenButton = document.querySelector('.header__burger');
 const menuCloseButton = document.querySelector('.sidebar__close');
-
-menuOpenButton?.addEventListener('click', () => {
-  sidebar?.classList.remove('sidebar--closed');
-});
-
 const menuReopenButton = document.querySelector('.sidebar-reopen');
 
-menuCloseButton?.addEventListener('click', () => {
-  sidebar?.classList.add('sidebar--closed');
-  document.body.classList.add('sidebar-is-closed');
-});
-
-menuReopenButton?.addEventListener('click', () => {
+const openSidebar = () => {
   sidebar?.classList.remove('sidebar--closed');
   document.body.classList.remove('sidebar-is-closed');
-});
+};
+
+const closeSidebar = () => {
+  sidebar?.classList.add('sidebar--closed');
+  document.body.classList.add('sidebar-is-closed');
+};
+
+menuOpenButton?.addEventListener('click', openSidebar);
+menuReopenButton?.addEventListener('click', openSidebar);
+menuCloseButton?.addEventListener('click', closeSidebar);

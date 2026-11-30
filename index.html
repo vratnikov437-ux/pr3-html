@@ -8,10 +8,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
   </head>
-  <body>
+  <body class="sidebar-is-closed">
 
     <button class="sidebar-reopen" type="button" aria-label="Открыть меню">☰</button>
-    <aside class="sidebar" id="cps-sidebar" aria-label="Боковая панель навигации">
+    <aside class="sidebar sidebar--closed" id="cps-sidebar" aria-label="Боковая панель навигации">
       <div class="sidebar__top">
         <button class="round-button sidebar__close" type="button" aria-label="Закрыть меню">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
@@ -61,7 +61,6 @@
     <header class="header">
       <div class="container header__container">
         <div class="header__logo">
-          <button class="header__burger" type="button" aria-label="Открыть меню" aria-controls="cps-sidebar">☰</button>
           <span class="header__divider"></span>
           <a href="/" class="header__logo-link" aria-label="CPS — главная">
             <img src="/src/assets/logo.png" alt="Логотип CPS" class="header__logo-img">
@@ -86,6 +85,7 @@
           <a href="#" class="icon-btn icon-btn--action">
             <img src="/icons/checkstatus.png" alt="Статус" class="icon-btn__img">
           </a>
+          <button class="header__burger" type="button" aria-label="Открыть меню" aria-controls="cps-sidebar">☰</button>
         </div>
       </div>
     </header>

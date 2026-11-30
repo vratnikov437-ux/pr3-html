@@ -10,10 +10,57 @@
   </head>
   <body>
 
+    <aside class="sidebar" id="cps-sidebar" aria-label="Боковая панель навигации">
+      <div class="sidebar__top">
+        <button class="round-button sidebar__close" type="button" aria-label="Закрыть меню">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+        <a class="sidebar__logo" href="/" aria-label="CPS — главная">
+          <img src="/src/assets/logo.png" alt="CPS" />
+        </a>
+        <button class="round-button sidebar__search" type="button" aria-label="Поиск">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.5 15.5 4.2 4.2"/></svg>
+        </button>
+      </div>
+      <nav class="navigation" aria-label="Основная навигация">
+        <ul class="navigation__list">
+          <li class="navigation__item navigation__item--active"><a href="#">Ремонт техники</a></li>
+          <li class="navigation__item"><a href="#">Услуги и сервисы</a></li>
+          <li class="navigation__item"><a href="#">Корпоративным клиентам</a></li>
+          <li class="navigation__item"><a href="#">Продавцам техники</a></li>
+          <li class="navigation__item"><a href="#">Партнерам</a></li>
+          <li class="navigation__item"><a href="#">Производителям</a></li>
+          <li class="navigation__item"><a href="#">Наши сервисные центры</a></li>
+          <li class="navigation__item"><a href="#">Контакты</a></li>
+        </ul>
+      </nav>
+      <footer class="sidebar__footer">
+        <div class="contact-buttons" aria-label="Быстрые контакты">
+          <a class="round-button" href="tel:88008908900" aria-label="Позвонить">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.8 9.2 3a1.5 1.5 0 0 1 1.8.9l1.1 2.7a1.5 1.5 0 0 1-.4 1.7L10 9.8a13.5 13.5 0 0 0 4.2 4.2l1.5-1.7a1.5 1.5 0 0 1 1.7-.4l2.7 1.1a1.5 1.5 0 0 1 .9 1.8l-.8 2.6a2 2 0 0 1-2 1.4A15.2 15.2 0 0 1 5.2 5.8a2 2 0 0 1 1.4-2Z"/></svg>
+          </a>
+          <a class="round-button" href="mailto:mail@cps.com" aria-label="Написать сообщение">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v11H8l-4 3v-14Z"/><path d="M8 9h8M8 13h5"/></svg>
+          </a>
+          <a class="round-button" href="#" aria-label="Профиль">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0Z"/></svg>
+          </a>
+        </div>
+        <a class="sidebar__email" href="mailto:mail@cps.com">mail@cps.com</a>
+        <a class="sidebar__phone" href="tel:88008908900">8 800 890 8900</a>
+        <div class="languages" aria-label="Выбор языка">
+          <a href="#" class="languages__link languages__link--muted">RU</a>
+          <a href="#" class="languages__link languages__link--active" aria-current="true">EN</a>
+          <a href="#" class="languages__link">CH</a>
+        </div>
+      </footer>
+    </aside>
+
+
     <header class="header">
       <div class="container header__container">
         <a href="/" class="header__logo">
-          <span class="header__burger">☰</span>
+          <button class="header__burger" type="button" aria-label="Открыть меню" aria-controls="cps-sidebar">☰</button>
           <span class="header__divider"></span>
           <img src="/src/assets/logo.png" alt="Логотип CPS" class="header__logo-img">
         </a>
